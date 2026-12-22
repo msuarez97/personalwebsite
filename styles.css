@@ -346,7 +346,7 @@ footer { text-align: center; color: var(--muted); font-size: 14px; padding: 40px
   #project-grid { grid-template-columns: repeat(3, 1fr); }
   #project-grid .project:first-child { grid-column: span 2; grid-row: span 2; display: flex; flex-direction: column; }
   #project-grid .project:first-child .thumb { flex: 1; aspect-ratio: auto; }
-  #project-grid .project:first-child img { object-position: left top; }
+  #project-grid .project:first-child img { position: absolute; inset: 0; padding: 24px 0; }   /* keeps a tall cover from stretching the tile */
   #project-grid .project:first-child .overlay p { font-size: 18px; max-width: 420px; }
 }
 
