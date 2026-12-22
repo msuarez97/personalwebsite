@@ -87,3 +87,13 @@ if (factButton) {
     factButton.textContent = '✦ Another one!';
   });
 }
+
+// Projects: "See all" shows or hides the extra tiles.
+const seeAll = document.getElementById('see-all');
+if (seeAll) {
+  seeAll.addEventListener('click', () => {
+    const open = document.getElementById('project-grid').classList.toggle('all');
+    seeAll.setAttribute('aria-expanded', open);
+    seeAll.textContent = open ? 'Show fewer' : 'See all 8 projects';
+  });
+}

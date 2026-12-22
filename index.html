@@ -25,6 +25,7 @@
       <a href="#about">About</a>
       <a href="#projects">Projects</a>
       <a href="#ai">Applied AI</a>
+      <a href="#mccombs">McCombs</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -79,7 +80,7 @@
     <section id="projects">
       <h2>Featured projects</h2>
       <p class="hint">Hover over (or tap) a project for a short description, and reach out to talk more in depth!</p>
-      <div class="grid">
+      <div class="grid" id="project-grid">
 
         <article class="project">
           <div class="thumb" tabindex="0">
@@ -90,6 +91,39 @@
           </div>
           <h3><a href="https://supplychainnow.com/" target="_blank" rel="noopener">Supply Chain Now ↗</a></h3>
           <p class="role">Product Owner &amp; Client Account Manager</p>
+        </article>
+
+        <article class="project">
+          <div class="thumb" tabindex="0">
+            <img src="assets/projects/co2ai.jpg" alt="CO2 AI website homepage" loading="lazy">
+            <div class="overlay">
+              <p>Led design and hosting to launch the site internally within BCG, then release it externally.</p>
+            </div>
+          </div>
+          <h3><a href="https://co2ai.com/" target="_blank" rel="noopener">CO2 AI ↗</a></h3>
+          <p class="role">Project Manager</p>
+        </article>
+
+        <article class="project">
+          <div class="thumb" tabindex="0">
+            <img src="assets/projects/motiva.jpg" alt="Motiva product page" loading="lazy">
+            <div class="overlay">
+              <p>Managed new product page releases, data integrations and website localization.</p>
+            </div>
+          </div>
+          <h3><a href="https://motiva.health/" target="_blank" rel="noopener">Motiva ↗</a></h3>
+          <p class="role">Staff Business Analyst</p>
+        </article>
+
+        <article class="project">
+          <div class="thumb" tabindex="0">
+            <img src="assets/projects/spinningthreads.jpg" alt="Spinning Threads book cover" loading="lazy" class="contain">
+            <div class="overlay">
+              <p>A novel about love and storytelling: a young journalist trapped by a hurricane befriends an older woman and uncovers a decades-old mystery.</p>
+            </div>
+          </div>
+          <h3><a href="https://www.amazon.com/dp/1636768571" target="_blank" rel="noopener">Spinning Threads ↗</a></h3>
+          <p class="role">Author · Published April 2021</p>
         </article>
 
         <article class="project">
@@ -116,17 +150,6 @@
 
         <article class="project">
           <div class="thumb" tabindex="0">
-            <img src="assets/projects/motiva.jpg" alt="Motiva product page" loading="lazy">
-            <div class="overlay">
-              <p>Managed new product page releases, data integrations and website localization.</p>
-            </div>
-          </div>
-          <h3><a href="https://motiva.health/" target="_blank" rel="noopener">Motiva ↗</a></h3>
-          <p class="role">Staff Business Analyst</p>
-        </article>
-
-        <article class="project">
-          <div class="thumb" tabindex="0">
             <img src="assets/projects/justinkhanna.jpg" alt="Justin Khanna website homepage" loading="lazy">
             <div class="overlay">
               <p>Set up the Squarespace site and designed product tiers, pricing and automation.</p>
@@ -134,17 +157,6 @@
           </div>
           <h3><a href="https://www.justinkhanna.com/" target="_blank" rel="noopener">Justin Khanna ↗</a></h3>
           <p class="role">Freelance Project Manager</p>
-        </article>
-
-        <article class="project">
-          <div class="thumb" tabindex="0">
-            <img src="assets/projects/co2ai.jpg" alt="CO2 AI website homepage" loading="lazy">
-            <div class="overlay">
-              <p>Led design and hosting to launch the site internally within BCG, then release it externally.</p>
-            </div>
-          </div>
-          <h3><a href="https://co2ai.com/" target="_blank" rel="noopener">CO2 AI ↗</a></h3>
-          <p class="role">Project Manager</p>
         </article>
 
         <article class="project">
@@ -164,18 +176,8 @@
           <p class="role">CRM Campaign Manager</p>
         </article>
 
-        <article class="project">
-          <div class="thumb" tabindex="0">
-            <img src="assets/projects/spinningthreads.jpg" alt="Spinning Threads book cover" loading="lazy" class="contain">
-            <div class="overlay">
-              <p>A novel about love and storytelling: a young journalist trapped by a hurricane befriends an older woman and uncovers a decades-old mystery.</p>
-            </div>
-          </div>
-          <h3><a href="https://www.amazon.com/dp/1636768571" target="_blank" rel="noopener">Spinning Threads ↗</a></h3>
-          <p class="role">Author · Published April 2021</p>
-        </article>
-
       </div>
+      <button type="button" class="see-all" id="see-all" aria-expanded="false">See all 8 projects</button>
     </section>
 
     <!-- 3. Applied AI -->
@@ -228,45 +230,72 @@
       </div>
     </section>
 
-    <!-- 4. Skills -->
-    <section id="skills">
-      <h2>Skills</h2>
-      <div class="skills">
+    <!-- 4. McCombs: involvement and coursework -->
+    <section id="mccombs">
+      <h2>At McCombs</h2>
 
-        <div class="skill-card">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 4v16M3 9h5M3 14h5"/></svg>
-          <h3>Product, project management &amp; delivery</h3>
-          <ul><li>Scrum / Agile</li><li>Jira</li><li>Smartsheet</li><li>ServiceNow</li><li>Figma</li></ul>
+      <h3 class="sub">Involvement</h3>
+      <div class="ai-grid">
+
+        <div class="ai-card" tabindex="0">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3c0 6 8 6 8 12M16 3c0 6-8 6-8 12M8 15c0 3 1 4 2 6M16 15c0 3-1 4-2 6M9 6h6M9 18h6"/></svg>
+          <span class="chip">Accelerator</span>
+          <h3>Nucleate business partner</h3>
+          <div class="overlay"><p>Partnering with an early-stage innovator in the Nucleate accelerator to turn a scientific breakthrough into a viable company.</p></div>
         </div>
 
-        <div class="skill-card">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/></svg>
-          <h3>Transformation &amp; communications</h3>
-          <ul><li>Business transformation</li><li>Technology change management</li><li>Corporate communications</li><li>Community engagement</li><li>Event planning</li></ul>
-        </div>
-
-        <div class="skill-card">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11v2a1 1 0 0 0 1 1h3l6 5V5L7 10H4a1 1 0 0 0-1 1z"/><path d="M17 9a4 4 0 0 1 0 6"/></svg>
-          <h3>Marketing &amp; CRM</h3>
-          <ul><li>Salesforce Marketing Cloud</li><li>HubSpot</li><li>Mailchimp</li><li>Email marketing campaigns</li><li>SEO</li><li>E-commerce</li></ul>
-        </div>
-
-        <div class="skill-card">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
-          <h3>Web &amp; platforms</h3>
-          <ul><li>WordPress</li><li>Squarespace</li><li>Website localization</li><li>AWS</li><li>SAP</li></ul>
-        </div>
-
-        <div class="skill-card">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8"/></svg>
-          <h3>AI &amp; automation</h3>
-          <ul><li>Claude</li><li>Power Automate</li><li>Circle (trigger automation)</li><li>Python (exploratory)</li></ul>
+        <div class="ai-card" tabindex="0">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.7-4.7"/></svg>
+          <span class="chip">Venture capital</span>
+          <h3>VC scout</h3>
+          <div class="overlay"><p>Scouting early-stage Austin startups for a San Francisco-based VC firm, assessing market size, earning potential and what it takes to scale.</p></div>
         </div>
 
       </div>
+
+      <h3 class="sub">Relevant coursework</h3>
+      <div class="ai-grid">
+
+        <div class="ai-card" tabindex="0">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.2 2.2M16.2 16.2l2.2 2.2M18.4 5.6l-2.2 2.2M7.8 16.2l-2.2 2.2"/></svg>
+          <span class="chip">Operations</span>
+          <h3>Operations Management</h3>
+          <div class="overlay"><p>Designing processes and supply chains that scale efficiently.</p></div>
+        </div>
+
+        <div class="ai-card" tabindex="0">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M7 16v-5M12 16V6M17 16v-8"/></svg>
+          <span class="chip">Marketing</span>
+          <h3>Analysis of Markets</h3>
+          <div class="overlay"><p>Market sizing, customer analytics and the data behind marketing decisions.</p></div>
+        </div>
+
+        <div class="ai-card" tabindex="0">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11v2a1 1 0 0 0 1 1h3l6 5V5L7 10H4a1 1 0 0 0-1 1z"/><path d="M17 9a4 4 0 0 1 0 6"/></svg>
+          <span class="chip">Marketing</span>
+          <h3>Marketing Management</h3>
+          <div class="overlay"><p>Segmentation, positioning and go-to-market strategy.</p></div>
+        </div>
+
+      </div>
+      <p class="links">
+        <a href="assets/Maria-Suarez-Transcript.pdf" download>Download unofficial transcript (PDF) ↓</a>
+      </p>
     </section>
 
-    <!-- 5. Contact -->
+    <!-- 5. Skills -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <dl class="skill-list">
+        <div><dt>Product, project management &amp; delivery</dt><dd>Scrum / Agile · Jira · Smartsheet · ServiceNow · Figma</dd></div>
+        <div><dt>Transformation &amp; communications</dt><dd>Business transformation · Technology change management · Corporate communications · Community engagement · Event planning</dd></div>
+        <div><dt>Marketing &amp; CRM</dt><dd>Salesforce Marketing Cloud · HubSpot · Mailchimp · Email marketing campaigns · SEO · E-commerce</dd></div>
+        <div><dt>Web &amp; platforms</dt><dd>WordPress · Squarespace · Website localization · AWS · SAP</dd></div>
+        <div><dt>AI &amp; automation</dt><dd>Claude · Power Automate · Circle (trigger automation) · Python (exploratory)</dd></div>
+      </dl>
+    </section>
+
+    <!-- 6. Contact -->
     <section id="contact" class="contact">
       <h2>Contact me</h2>
       <p>I'd love to connect! Reach out about product, strategy, writing, startups, literature, or anything in between.</p>
@@ -276,7 +305,7 @@
       </p>
     </section>
 
-    <!-- 6. Fun fact generator (not in the top menu) -->
+    <!-- 7. Fun fact generator (not in the top menu) -->
     <section id="fun" class="fun">
       <h2>Just for fun</h2>
       <p>I love learning new things. If you do too, here's a little fun fact generator. Hope you learn something fun today!</p>
